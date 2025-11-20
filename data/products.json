@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Black Hoodie",
+    "price": 39.99,
+    "category": "hoodie",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Urban White Hoodie",
+    "price": 42.99,
+    "category": "hoodie",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Blue Street Hoodie",
+    "price": 44.99,
+    "category": "hoodie",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Pink Soft Hoodie",
+    "price": 41.50,
+    "category": "hoodie",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Kids Green Hoodie",
+    "price": 29.99,
+    "category": "hoodie",
+    "gender": "unisex",
+    "age": "kid",
+    "image": "assets/img/p5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Basic White Tee",
+    "price": 14.99,
+    "category": "tshirt",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Oversize Black Tee",
+    "price": 19.99,
+    "category": "tshirt",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Vintage Yellow Tee",
+    "price": 18.50,
+    "category": "tshirt",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Kids Cartoon Tee",
+    "price": 12.99,
+    "category": "tshirt",
+    "gender": "unisex",
+    "age": "kid",
+    "image": "assets/img/p9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Sport Red Tee",
+    "price": 16.99,
+    "category": "tshirt",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Blue Denim Jacket",
+    "price": 59.99,
+    "category": "jacket",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Black Denim Jacket",
+    "price": 62.99,
+    "category": "jacket",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "White Denim Jacket",
+    "price": 58.99,
+    "category": "jacket",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Kids Soft Jacket",
+    "price": 34.99,
+    "category": "jacket",
+    "gender": "unisex",
+    "age": "kid",
+    "image": "assets/img/p14.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Urban Puffer Jacket",
+    "price": 74.99,
+    "category": "jacket",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p15.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Black Cargo Pants",
+    "price": 29.99,
+    "category": "pants",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p16.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Gray Joggers",
+    "price": 24.99,
+    "category": "pants",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p17.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Beige Joggers",
+    "price": 26.99,
+    "category": "pants",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p18.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Kids Blue Pants",
+    "price": 19.99,
+    "category": "pants",
+    "gender": "kid",
+    "age": "kid",
+    "image": "assets/img/p19.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Sport Black Leggings",
+    "price": 21.99,
+    "category": "pants",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p20.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Classic Black Cap",
+    "price": 12.99,
+    "category": "accessory",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p21.jpg"
+  },
+  {
+    "id": 22,
+    "name": "White Logo Cap",
+    "price": 13.99,
+    "category": "accessory",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p22.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Kids Red Cap",
+    "price": 9.99,
+    "category": "accessory",
+    "gender": "kid",
+    "age": "kid",
+    "image": "assets/img/p23.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Black Beanie",
+    "price": 11.50,
+    "category": "accessory",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p24.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Streetwear Bandana",
+    "price": 7.99,
+    "category": "accessory",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p25.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Blue Oversize Hoodie",
+    "price": 43.99,
+    "category": "hoodie",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p26.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Minimalist White Tee",
+    "price": 15.50,
+    "category": "tshirt",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p27.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Green Eco Tee",
+    "price": 17.99,
+    "category": "tshirt",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p28.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Black Varsity Jacket",
+    "price": 65.99,
+    "category": "jacket",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p29.jpg"
+  },
+  {
+    "id": 30,
+    "name": "White Varsity Jacket",
+    "price": 66.99,
+    "category": "jacket",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p30.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Street Cargo Shorts",
+    "price": 22.99,
+    "category": "shorts",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p31.jpg"
+  },
+  {
+    "id": 32,
+    "name": "White Summer Shorts",
+    "price": 20.99,
+    "category": "shorts",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p32.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Kids Fun Shorts",
+    "price": 14.99,
+    "category": "shorts",
+    "gender": "kid",
+    "age": "kid",
+    "image": "assets/img/p33.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Black Sport Shorts",
+    "price": 18.99,
+    "category": "shorts",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p34.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Blue Board Shorts",
+    "price": 19.99,
+    "category": "shorts",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p35.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Soft Pink Hoodie",
+    "price": 39.99,
+    "category": "hoodie",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p36.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Kids Yellow Hoodie",
+    "price": 27.99,
+    "category": "hoodie",
+    "gender": "kid",
+    "age": "kid",
+    "image": "assets/img/p37.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Dark Green Hoodie",
+    "price": 42.99,
+    "category": "hoodie",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p38.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Black Slim Tee",
+    "price": 16.50,
+    "category": "tshirt",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p39.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Kids Blue Tee",
+    "price": 11.99,
+    "category": "tshirt",
+    "gender": "kid",
+    "age": "kid",
+    "image": "assets/img/p40.jpg"
+  },
+  {
+    "id": 41,
+    "name": "White Casual Pants",
+    "price": 23.99,
+    "category": "pants",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p41.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Sport Track Pants",
+    "price": 24.99,
+    "category": "pants",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p42.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Brown Cargo Pants",
+    "price": 27.49,
+    "category": "pants",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p43.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Kids Sport Pants",
+    "price": 17.99,
+    "category": "pants",
+    "gender": "kid",
+    "age": "kid",
+    "image": "assets/img/p44.jpg"
+  },
+  {
+    "id": 45,
+    "name": "White Street Jacket",
+    "price": 72.99,
+    "category": "jacket",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p45.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Classic Black Hoodie 2.0",
+    "price": 40.99,
+    "category": "hoodie",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p46.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Sky Blue Tee",
+    "price": 14.99,
+    "category": "tshirt",
+    "gender": "unisex",
+    "age": "adult",
+    "image": "assets/img/p47.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Street Logo Hoodie",
+    "price": 48.99,
+    "category": "hoodie",
+    "gender": "male",
+    "age": "adult",
+    "image": "assets/img/p48.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Simple Gray Tee",
+    "price": 13.99,
+    "category": "tshirt",
+    "gender": "female",
+    "age": "adult",
+    "image": "assets/img/p49.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Kids Red Hoodie",
+    "price": 25.99,
+    "category": "hoodie",
+    "gender": "kid",
+    "age": "kid",
+    "image": "assets/img/p50.jpg"
+  }
+]
