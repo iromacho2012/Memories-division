@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memories Division — Cart</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo">MD</div>
+            <div>
+                <h1>Cart</h1>
+            </div>
+        </div>
+        <div class="nav-actions">
+            <a href="index.html" class="menu-btn">← Continue shopping</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="cartContainer"></section>
+        <section id="checkout" class="checkout-box">
+            <p>Total: <strong id="cartTotal">€0.00</strong></p>
+            <button id="clearCartBtn" class="btn">Clear cart</button>
+            <button id="checkoutBtn" class="btn">Checkout</button>
+        </section>
+    </main>
+
+    <footer>
+        © <span id="year"></span> Memories Division — student project
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

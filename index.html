@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memories Division — Shop</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo">MD</div>
+            <div>
+                <h1>Memories Division</h1>
+                <small class="muted">Clothes that carry a memory</small>
+            </div>
+        </div>
+
+        <div class="nav-actions">
+            <div class="search">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 21l-4.35-4.35" stroke="#666" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <circle cx="11" cy="11" r="6" stroke="#666" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                <input id="searchInput" placeholder="Search products..." />
+            </div>
+
+            <button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+            <a href="cart.html" class="cart-btn" aria-label="View cart">🛒<span class="cart-count"
+                    id="cartCount">0</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="welcome">
+                <div>
+                    <h2>Welcome to Memories Division</h2>
+                    <p>Create memories, wear them. Browse our curated collection for kids and adults.</p>
+                </div>
+                <div class="filters">
+                    <select id="genderFilter" class="select">
+                        <option value="all">Gender: All</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="unisex">Unisex</option>
+                    </select>
+                    <select id="ageFilter" class="select">
+                        <option value="all">Age: All</option>
+                        <option value="kid">Kid</option>
+                        <option value="adult">Adult</option>
+                    </select>
+                    <button class="btn" id="resetBtn">Reset</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div id="productsGrid" class="grid"></div>
+        </section>
+    </main>
+
+    <div class="menu" id="menu">
+        <button data-action="home">Home</button>
+        <button data-action="shop" onclick="location.href='shop.html'">Shop</button>
+        <button data-action="categories">Categories</button>
+        <button data-action="contact">Contact</button>
+    </div>
+
+    <footer>
+        © <span id="year"></span> Memories Division — student project
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

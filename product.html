@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memories Division — Product</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">
+            <div class="logo">MD</div>
+            <h1>Memories Division</h1>
+        </div>
+        <div class="nav-actions">
+            <button class="menu-btn" id="menuToggle">☰</button>
+            <a href="cart.html" class="cart-btn">🛒<span class="cart-count" id="cartCount">0</span></a>
+        </div>
+    </nav>
+
+    <section class="container product-detail">
+        <div class="product-card-detail">
+            <div class="img">
+                <img id="productImage" src="assets/img/default.jpg" alt="Product Image">
+            </div>
+            <div class="details">
+                <h2 id="productName">Product Name</h2>
+                <p id="productCategory">Category</p>
+                <p id="productPrice">€0.00</p>
+                <p id="productDescription">Description</p>
+                <div class="actions">
+                    <button class="add" id="addToCartBtn">Add to Cart</button>
+                    <a class="view" id="backToShop" href="index.html">← Back to shop</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="yearFooter"></span> Memories Division. All rights reserved.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

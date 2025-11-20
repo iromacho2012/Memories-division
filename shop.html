@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memories Division — Shop</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Reuse navbar from index -->
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo">MD</div>
+            <div>
+                <h1>Memories Division</h1>
+                <small class="muted">Browse all products</small>
+            </div>
+        </div>
+        <div class="nav-actions">
+            <div class="search">
+                <input id="searchInput" placeholder="Search products..." />
+            </div>
+            <a href="cart.html" class="cart-btn">🛒<span class="cart-count" id="cartCount">0</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="container">
+            <div id="productsGrid" class="grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        © <span id="year"></span> Memories Division — student project
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
