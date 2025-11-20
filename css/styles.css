@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Memories Division — FakeGods Streetwear (Azul + Amarillo Oscuro) */
+
+:root {
+    --blue: #1e3a8a;
+    --blue-light: #3b82f6;
+    --navy: #0a1a2f;
+    --yellow-dark: #b8860b;
+    --gray-dark: #333333;
+    --gray: #777777;
+    --gray-light: #e6e6e6;
+    --bg: #fafafa;
+    --white: #ffffff;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    --radius: 10px;
+    --font: "Poppins", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font);
+}
+
+body {
+    background: var(--bg);
+    color: var(--gray-dark);
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: var(--white);
+    box-shadow: var(--shadow);
+    padding: 18px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, var(--blue), var(--navy));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    border: 2px solid var(--yellow-dark);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo:hover {
+    transform: rotate(-3deg) scale(1.05);
+    box-shadow: 0 10px 20px rgba(30, 58, 138, 0.4), 0 0 14px rgba(184, 134, 11, 0.5);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    padding: 8px 14px;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.3);
+}
+
+.search input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 150px;
+    font-size: 14px;
+    color: var(--blue);
+}
+
+.menu-btn,
+.cart-btn {
+    background: linear-gradient(135deg, var(--blue), var(--blue-light));
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu-btn:hover,
+.cart-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 18px rgba(30, 58, 138, 0.5), 0 0 10px rgba(184, 134, 11, 0.4);
+}
+
+.cart-btn {
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -4px;
+    right: -6px;
+    background: var(--yellow-dark);
+    color: var(--white);
+    border-radius: 999px;
+    padding: 2px 6px;
+    font-size: 12px;
+}
+
+/* HERO / WELCOME */
+.hero-section {
+    padding: 30px;
+}
+
+.welcome-box {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+}
+
+.welcome-box h2 {
+    font-size: 22px;
+    color: var(--gray-dark);
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+}
+
+.welcome-box p {
+    color: var(--gray);
+    margin-top: 4px;
+}
+
+/* PRODUCT GRID */
+.container {
+    padding: 20px 30px;
+}
+
+#productsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--white);
+    border-radius: calc(var(--radius));
+    padding: 14px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border 0.25s ease;
+    border: 2px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.03) rotate(1deg);
+    box-shadow: 0 12px 28px rgba(30, 58, 138, 0.35), 0 0 12px rgba(184, 134, 11, 0.3);
+    border: 2px solid var(--blue);
+}
+
+.img img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.title {
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    color: var(--gray);
+}
+
+.price {
+    font-weight: 700;
+    color: var(--gray-dark);
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.add {
+    flex: 1;
+    background: linear-gradient(135deg, var(--blue), var(--navy));
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.25s ease;
+    font-weight: 600;
+}
+
+.add:hover {
+    background: linear-gradient(135deg, var(--yellow-dark), var(--blue-light));
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(30, 58, 138, 0.5), 0 0 12px rgba(184, 134, 11, 0.35);
+}
+
+.view {
+    flex: 1;
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* MENU */
+.menu {
+    position: fixed;
+    right: 20px;
+    top: 80px;
+    background: var(--white);
+    padding: 12px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: none;
+    min-width: 200px;
+}
+
+.menu.open {
+    display: block;
+}
+
+.menu button {
+    width: 100%;
+    text-align: left;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(135deg, var(--blue-light), var(--navy));
+    color: white;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.4), 0 0 10px rgba(184, 134, 11, 0.35);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: var(--gray);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    #productsGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 750px) {
+    #productsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 450px) {
+    #productsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .search {
+        display: none;
+    }
+}
+
+/* Tipografías streetwear */
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+}
+
+.product-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.7rem;
+    letter-spacing: 1px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
